@@ -1,1 +1,1 @@
-**MVP**, **Lean Startup**
+**Agile**, **MVP**, **Lean Startup**
