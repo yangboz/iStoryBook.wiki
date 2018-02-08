@@ -52,6 +52,8 @@ MVP —— Mininum Viable Product，针对天使用户的最小功能组合，�
 
 3.分享:合成一张卡片图片可以分享到朋友圈；
 
+![v0.0.1](https://raw.githubusercontent.com/yangboz/iStoryBook/master/assets/%E9%AA%91%E5%A3%AB%E5%86%92%E9%99%A9Begin00.png)
+
 ### v0.0.2:
 
 1.设置:获取微信用户基本信息，图像作为角色默认图像，支持人脸图像更换；
