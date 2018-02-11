@@ -63,6 +63,36 @@ Some transactions, for example, crowdfunding transactions for new projects, can 
 
 6.**Value价值**
 
+The ecosystem of Game Machine sets as the purpose development a game industry, improvement of products quality and creation of global loyal audience around the project. The value of system is created and supported for each participant of Game Machine.
+
+****TO THE GAMER****
+
+Gamers are the main participants of an ecosystem therefore exactly around their needs and problems and Game Machine is under construction. Base gamers have an opportunity to participate in development of the cryptoworld and to receive an award for it in liquid cryptocurrency Gamefuel. By means of the client of Game Machine Client the gamer gets full access to possible use of this cryptocurrency:
+
+• Purchase of in-game items in favorite games
+
+• Translations Gamefuel between participants of system,
+
+• Participation in crowdfunding interesting projects,
+
+• Performance of motivated tasks for an award,
+
+• Safe and simple intergame exchange of items,
+
+• Access to new opportunities in the game world, such as purchase of an in-game items in the p2p-credit, rent of in-game items for a while,
+
+• Access to any services using cryptocurrency Gamefueland Game Machine smart contracts.
+
+**In details about in-game items**
+
+The in-game item is the item existing in a game and used by gamers for the purpose of improvements of a game character’s characteristics. Such items of a miscellaneous in uence game process: in some games items directly improve character’s characteristics and in uence balance and superiority over other players, in others are means of manifestation of identity.
+It is possible to receive items in the di erent ways depending on a game and the item. Some items are given only for certain achievements in a game and demand time expenditure, some items can be bought directly from the developer of a game, and some can be received only having exchanged with other player.
+
+From the moment of online games emergence Internet services for exchange and purchase of items among players began to appear in large quantities. 
+
+The known MMORPG World of Warcraft, Lineage 2 and others in which game currency was in great demand not only on o cial servers, but also on the emulators started by enthusiasts were the  rst wave. Exactly due to it there was a growing and self-organized market in which not only developers of games, but also directly players began to participate. Emergence of skins (a wrapper for items) in the game Counter-Strike became the second wave: Global
+O ensive from Valve after which skins began to use as actual value: marketplaces, exchangers, game services with items and many other things began to appear.
+
 7.To the gamer给游戏
 
 8.To the advertiser给广告商
