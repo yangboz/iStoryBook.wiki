@@ -8,7 +8,47 @@ The game and advertising platforms are releasing on the basis of Game Machine wh
 
 ![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine001.png)  
 
+Due to a combination of the principles of Limited-Proof-of-Work, Proof-of-Authority, Proof-of-Stake the ecosystem of Game Machine allows to exclude unfair participants, removes a fraud-traffic and gives the chance to gamers to choose only those projects which really are interesting for them.
+
+For support of infrastructure and its promoting after a start of a Game Machine blockchain we launch:
+
+• Game Machine Client — a miner and the program for gamers.
+
+• Rise Machine — the platform for ICO crowd funding of games.
+
+• Ads Machine — the advertising exchange for a game industry.
+
+• Exchange Machine — the crypto exchange for gamers.
+
+Further, this list is supplemented already with any project on the basis of a blockchain of Game Machine and cryptocurrency Gamefuelfor a game industry from exterior developers who will support infrastructure of Game Machine and a game industry.
+We will make joint efforts with all adherents everything that this contribution to development of the game and advertising industry did not remain unnoticed.
+
 4.**Advantages of Game Machine游戏机器的优势**
+
+**Low commissions**
+
+The commission is adapted under a game industry. The minimum size will provide an opportunity to make a binding even to micro transactions in an equivalent of several cents.
+
+**Combination of the principles**
+
+The combination of the principles used in con rmation of transactions, actions, etc. allows
+to exclude fraud, to increase reliability of system and to strengthen trust to participants of
+a system. The used principles are Limited-Proof-of-Work, Proof-of-Authority, Proof-of-Stake.
+
+**Smart contracts**
+
+Simple smart contracts and the minimum commission give the chance to create any projects for a game industry: game exchangers, shops, cybersports services to hold mass and pair tournaments, to include in the games and many other things.
+Simple entrance to an ecosystem
+Involvement of gamers happens with the help of a product of Game Machine Client. It is the functional program for PC allowing to use fully all power of modern technologies. The simplest and clear access to a mining, game items, transfers of cryptocurrency, crowd funding and games shops, and also social components of the appendix.
+
+**It is ready for exchange**
+
+Exchange of items or services for gamers, a game developers, advertisers most conveniently and quickly. All assets, from gaming experience to  nishing items for a popular game tokenize most simply. Use of smart contracts and a blockchain does transactions and exchange the safest and transparent.
+
+**Safety**
+
+Realization of the main currency in Game Machine ecosystem (Gamefuel) fully corresponds to the CCSS standards in order to ensure of the maximum indicators of safety.
+
 
 5.**Basic principles of Game Machine network游戏机器网络的基本原则**
 
