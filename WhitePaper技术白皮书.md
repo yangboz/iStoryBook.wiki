@@ -52,6 +52,15 @@ Realization of the main currency in Game Machine ecosystem (Gamefuel) fully corr
 
 5.**Basic principles of Game Machine network游戏机器网络的基本原则**
 
+**Limited-Proof-of-Work (LPoW)**
+
+Di erence from classical Proof-of-Work in which equipment power directly in uences awards and creates “a power race” creating many negative factors, such as: the di cult entrance of new participants, forces to make investments in the equipment, but not in development of network, strong increase in consumption of electricity, etc. LPoW allows to remove these problems, having made access to a possibility of use of PoW limited.
+The used restrictions: a mining from the special equipment and farms with high rates of speed (restriction on speed and as the equipment), access to a mining only gamers (authorizations Steam Auth, Twitch.tv, Wargaming.net ID etc.) and other types de ned at a design stage of a blockchain of Game Machine.
+
+**Proof-of-Authority**
+
+Some transactions, for example, crowdfunding transactions for new projects, can be con rmed by means of the principle of Proof-of-Authority. The authoritative user of an ecosystem of Game Machine during participation improves the global indicators, such as time of system use, progress, mining speed, the number of the carried-out transactions, an expertise in system, level in the connected services and games, etc. Such transactions allow to make more reliable carrying out crowd funding/rent/sale in the game sphere.
+
 6.**Value价值**
 
 7.To the gamer给游戏
