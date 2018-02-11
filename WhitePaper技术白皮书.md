@@ -93,6 +93,19 @@ From the moment of online games emergence Internet services for exchange and pur
 The known MMORPG World of Warcraft, Lineage 2 and others in which game currency was in great demand not only on o cial servers, but also on the emulators started by enthusiasts were the  rst wave. Exactly due to it there was a growing and self-organized market in which not only developers of games, but also directly players began to participate. Emergence of skins (a wrapper for items) in the game Counter-Strike became the second wave: Global
 O ensive from Valve after which skins began to use as actual value: marketplaces, exchangers, game services with items and many other things began to appear.
 
+Now virtual items is a standard practice in online games, especially with model of monetization free-to-play. The most mass online games with items it is possible to call next games:
+
+• Steam platform games: Counter-Strike, Dota 2, Team Fortress 2, Player Unknowns Battlegrounds and other. In these games in quality the main unit of a virtual item uses skins. The term a skin comes from typical function of this virtual item: it changes appearance of a game avatar of the user, weapon or the equipment. Skins can exchange between users and to sell/buy respectively.
+
+• Wargaming games: World of Tanks, World of Warships, World of Warplanes. In
+these games the main unit of a virtual item are an internal currency (gold or doubloons depending on a concrete game). For this currency it is possible to buy the special equipment possessing special characteristics and giving advantage in  ght. The main way of receiving gold is the investment of own means. In these games there is no possibility of items exchange between players, but there is a possibility of an item purchase as to itself, and as a gift to any user.
+
+• Blizzard games: World of Warcraft, Hearthstone, Overwatch, etc. In these games di erent schemes of monetization and di erent ways of interaction with in-game items. For example, it is possible to transfer any things in a game at an auction in World of Warcraft, in Hearthstone monetization is based on purchase of peculiar “boosters” — packs of  ve cards of a di erent rarity.
+
+• Online games (MMORPG) from other developers: Warthunder, Archeage, Eve
+Online, Lineage 2, Aion, RF Online, Warface, Perfect World and great number of others. In all these games there is an internal currency (gold, Aden, the credits, etc. depending on a game). Schemes of connection and monetization di erent, but all allow to receive internal currency of a game on a certain player by means of external services.
+
+
 7.To the gamer给游戏
 
 8.To the advertiser给广告商
