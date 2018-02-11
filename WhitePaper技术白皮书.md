@@ -105,6 +105,46 @@ these games the main unit of a virtual item are an internal currency (gold or do
 • Online games (MMORPG) from other developers: Warthunder, Archeage, Eve
 Online, Lineage 2, Aion, RF Online, Warface, Perfect World and great number of others. In all these games there is an internal currency (gold, Aden, the credits, etc. depending on a game). Schemes of connection and monetization di erent, but all allow to receive internal currency of a game on a certain player by means of external services.
 
+****TO THE ADVERTISER****
+
+Advertisers can use Gamefuel coins for creation of advertising campaigns in the form of
+o er for gamers in an o ce of the advertiser of Game Machine Ads. For this purpose
+the advertiser needs to create a campaign, to establish the award size for the gamer, to create the description of a task and necessary metrics then to transfer the necessary amount Gamefuel for carrying out advertising campaign to the transit address for the subsequent distribution of an award for performance of tasks between gamers.
+The transit address is public and transparent and viewing of transaction is available to any user.
+Check of a task performance happens on the server, and the message about
+achievement of necessary steps and the purpose is transmitted through Game Machine Ads API or special SDK for PC/Android/iOS.
+
+Possible o er types for gamers:
+
+• video viewing,
+
+• transition to the website,
+
+• installation of the application or programs,
+
+• achievement of certain results in the appendix and the program (for example, achievement of level, etc.)
+
+• other types of actions which can be declared through Game Machine Ads API.
+
+Payment by means of suspense account and Gamefuel coins guarantees transparency of coins distribution among the gamers who are carrying out an o er, purity of a tra c (these are only the gamers who underwent validation for a mining using the client of Game Machine), speed of advertising start campaign and exact analytics.
+From service for advertisers of Game Machine Ads takes the responsibility for moderation of campaigns, maintenance and help, keeping for support of these services the commission at the rate from 2% to 5% of the total cost of advertising campaign.
+The minimum cost of advertising campaign for launch will make 1 000 Gamefuel that gives the chance to get an access to advertising network even to small publishers of games and small business.
+
+Problems of classical o er advertising networks are solved with the help of blockchain technology and opportunities to use data on the user of the client of Game Machine for con rmation of reality of the participant. So, the advertiser can make the company available only for gamers who use Game Machine more than 3 months or bound phone and
+connected an entrance through TOTP.
+
+****TO THE GAME DEVELOPER****
+
+We divide advantage of a product for the sphere of development into 2 large sectors: the companies and big, already taken place, teams and small teams or indie-developers. Each of these segments is subject to the problems and looks for their decisions.
+
+**To the companies and big teams**
+
+The large companies and big teams will have an opportunity to monetize a tra c which they could not monetize earlier. It gives arrival of the new capitals and reduces costs for marketing expenses for interaction with this audience.
+
+**To indie-developers and small teams**
+
+Indie-developers will be able to carry out crowd funding of the game on the Rise Machine platform and to attract the capital from the interested audience which is usually not participating in crowdfunding because of lack of the necessary sum and also the  first players.
+
 
 7.To the gamer给游戏
 
@@ -112,7 +152,27 @@ Online, Lineage 2, Aion, RF Online, Warface, Perfect World and great number of o
 
 9.To the game developer给游戏开发者
 
+
 **10.Short game-industry review and advertising market around游戏行业简短回顾及广告市场周边**
+
+The global game market over the past few years shows positive dynamics and rather rapid growth. It agrees to research of the Newzoo company, in 2016 it made $101.1 billion, in 2017 will make already $108.9 billion, and by 2020 will pass for $128.5 billion. We invite you to become a part of this new and dynamically emerging market.
+The general interest of audience in this market is attracted by really rapid growth of its segment — the eSports market which shows really impressive dynamics of growth. From 2015 till 2016 it grew more than by 43% — from $325 million to $463 million. In 2020 the market of cybersport can already reach volumes in $1.5 billion. This segment, besides
+growth in monetary volume, shows the same volumes in growth of audience. For example, one of the most popular championships in the world of cybersport of The International on the game Dota 2 in 2017 reached peak in more than 10 million viewers at once, and in 2014 the similar peak was at the level of 2 million. For comparison, the  nal of the seventh season of Game of Thrones was watched (или has been watched) by the audience of 12 million
+people. Other known championship on the game League of Legends this year collected the general audience of the unique audience near 43 million people.More than 50% of audience of broadcast of cybersports meets in the eSports market investigated by the Newzoo company are not only an audience of cybersport, but also the acting gamers spending free time in favorite computer games.
+In the global market of computer games 42% of the market of mobile-games are included, 23% of the market of computer games and 31% of the market of games for consoles. The total amount of the market is estimated at $108.9 billion for 2017 from which to a share of games for PC more than $25 billion come. Despite a trend of reduction of percentage volume of a share of games for PC and games for the console in general, volume in money remains same (about $25 billion for PC and $33 billion for the console), it is possible to call a tendency positive as developers of large games for PC master also the mobile-market. So, the most known example, the game Hearthstone from the Blizzard company which is
+multi platform (there are versions for PC, Android, iOS, macOS, etc.) thanks to inclusion of a mobile-segment in February, 2016 passed for 50 million users.
+One of large segments of the global game market is the market of marketing and advertising. Now on the market there are services that allow advertisers to communicate directly with the gaming audience, for example, one of the most famous gamer streaming services Twitch.tv is visited by more than 100 million people a month, who spend an average of watching their favorite streams more than 100 minutes a day. (note: Stream is a live video game / event / championship broadcast).
+
+However, as this market is at a development stage, it is impossible to call it available to all segments of advertisers. The entrance on the global market of gamers and on its segments is used generally by pioneers and creators of these segments or large brands. For example, in the eSports market such brands as Coca-Cola, Audi, Red Bull, Intel, ESPN, Taco Bell and others are already involved in sponsorship. Large brands are tied not only on advertising purchase, but also on sponsorship. It agrees to the latest data in 2018 and 2019 division into direct advertising and sponsorship in the eSports market will approach 50%.
+In a mobile-segment of the global game market regarding marketing and advertising a market division picture absolutely di erent: o er advertising networks are strongly developed, for example ironSource, Tapjoy, Fyber. These are dynamically developing companies, for example, the Israeli company ironSource later second round of investments and merges to the SuperSonic company it is estimated more, than at $1 billion. Such advertising networks are intermediaries between publishers of games and mobile applications and advertisers and are not deprived of problems which disturb game publishers and gamers. Despite this it is possible to call o er advertising networks the most pro table way of monetization free-to-play mobile games for developers and publishers of games at present.
+Including thanks to it the size of the market of mobile games will reach in 2017 $42 billion against $25 billion the market of computer games (without browser). The paradox and need of introduction of direct communication on the market of PC games is con rmed by the number of players: according to Newzoo in 2017 players on mobile platforms are about 30% less, than on PC (825 million mobile players against 1.2 billion players on PC). Introduction of modern tools on interaction from audience can give new breath to the segment of PC games losing percent.
+
+
+**“ESports. If you’re a marketer, this is one of those words that’s started to buzz around you are sure you’re going to be sick of soon.”**
+
+— Forbes, Why eSports Is The Next Big Thing In Marketing
+ 
+
 
 **11.The solved industry problems解决的行业问题**
 
