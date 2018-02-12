@@ -1,3 +1,5 @@
+> Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.
+
 Welcome to the iStoryBook wiki!
 
 MVP —— Mininum Viable Product，针对天使用户的最小功能组合，针对最小用户级的最小产品级
