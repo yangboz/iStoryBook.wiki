@@ -473,7 +473,13 @@ The program has a possibility of work in the background, a conclusion of notices
 
 Screenshots of the Game Machine program for Windows OS are given below.
 
-![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine003.png)
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine005.png)
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine006.png)
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine007.png)
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine008.png)
 
 
 **24.Development plan of project项目开发计划**
