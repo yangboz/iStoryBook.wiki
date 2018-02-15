@@ -481,6 +481,7 @@ Screenshots of the Game Machine program for Windows OS are given below.
 
 ![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine008.png)
 
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine009.png)
 
 **24.Development plan of project项目开发计划**
 
@@ -664,7 +665,7 @@ Exchange for Gamefuel coins will be carried out after start of the main Game Mac
 
 **Use of the funds raised on ICO**
 
-![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine009.png)
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine010.png)
 
 **Safety and responsibility for the raised funds**
 
@@ -673,7 +674,7 @@ The main amount of collecting is transferred on this Ethereum-purse during ICO b
 
 **Achievement of the objectives of collecting and the realized products**
 
-![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine010.png)
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine011.png)
 
 **Description of the contract of an exchange token**
 
@@ -685,10 +686,109 @@ After start of the main network Game Machine the exchange token will be exchange
 The code of the contract of an exchange token Game Machine (further — GMIT) is located in the Github system on the account gmo cial (it is available on to the reference) and the main code of the contract is given below.
 The token is based on the contract MintableToken from Open Zeppelin.
 
-![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine011.png)
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine012.png)
+
+The token of GMIT is ERC-20 a compatible token in Ethereum network with the name Game Machine Ico Token and a symbol of GMIT. Decimals after point — 18.
+
+Description of the contract ICO
+
+The code of the contract of the carried-out crowdsale of Game Machine is located in the Github system on the account gmo cial and is available on to the reference.
+
+Description of future Gamefuel contract
+
+Future Gamefuel contract will be ERC-20 compatible token with 18 decimals after point.
 
 **31.Game Machine Development**
 
+**TO THE GAMER**
+
+After o cial start of Gamefuel coin in the client of Game Machine gamers will be able to receive the coins bought during ICO on the purse and to fully use them for any opportunities: to exchange for game items, to use for purchase and sale of items on third-party resources, to open exclusive cases, to play matches on coins and many other things.
+As the coin of Gamefuel is interesting not only to gamers and is liquid, depending on a course purchase of a coin on ICO will give the great opportunities as after ICO an opportunity to receive a coin will be limited to a mining, tasks and purchase at the exchange.
+
+**TO THE ADVERTISER**
+
+Besides support and to contribution of development of new advertising service of direct communication with gamers the advertiser will be able to buy Gamefuel coins at minimum price and to use them at any time as necessary. As interest of gamers in performance of tasks is tied to exchange rate at the exchange, later investment will be less favorable. The advertiser will be able to open access to new large-scale audience and to be one step away ahead of other players of the market.
+
+**TO THE GAME-INDUSTRY AND INDIE-DEVELOPERS**
+
+At the moment o er advertising networks do not allow to receive large volumes of a tra c from personal computers, and mobile devices are the main source. Gamefuel will allow to receive an inexpensive tra c of gamers not only to big game publishing houses, but also a huge number of independent indie-developers.
+
+Also by means of Game Machine of the company of the game-industry will be able to monetize earlier in principle a tra c resistant to monetization.
+
+**TO THE CRYPTO-INVESTORS**
+
+The market of a mining of many cryptocurrencies was  ooded by huge farms. For example, about 80% of capacities of a mining of cryptocurrency of Bitcoin is in China, what forces alternative currencies to pass from the principle of Proof-of-Work to other principles of work.
+Game Machine gives the chance to gamers to develop a really decentralized network of miner worldwide where justice and division of an award will not depend on greed and  nancial solvency of a miner.
+
+**TO THE TRADER**
+
+Considering model of a turn of Gamefuel coin and interest in a coin among di erent communities it is possible to predict positive behavior of a coin at the exchanges. As the coin will be brought to the exchange, the trader will have all opportunities for carrying out various operations with it for enhancement of own capital. To buy tokens on start at more favorable price, and then to invest in IGO.
+
 **33.Team**
 
+CEO
+
+COO
+
+Marketing Business Development
+
+Lead Server Developer
+
+Lead Client Developer
+
+Marketer
+
+Java Developer
+
+PHP Developer
+
+Art Director / Designer
+
 **36.Disclaimer**
+
+We understand the concerns that potential investors may have regarding GAME MACHINE proj- ect and its development. You can  nd out our risks declaration in the following document:
+NOTICE TO RESIDENTS OF THE UNITED STATES
+GAME MACHINE REPRESENTS THAT TO ITS BEST KNOWLEDGE AND UNDERSTANDING THE OF- FER AND OFFERING OF THESE GMIT TOKENS DOES NOT CONSTITUTE AN OFFER AND OFFERING OF A SECURITY OR OF GAMBLING CHIPS. IN CASE OF DOUBT, BE ADVISED THAT THE OFFER AND OFFERING OF THE GMIT TOKENS HAS NOT BEEN REGISTERED UNDER THE U.S. SECURI- TIES ACT OF 1933, AS AMENDED (THE “SECURITIES ACT”), OR UNDER THE SECURITIES LAWS OF CERTAIN STATES. THESE GMIT TOKENS MAY NOT BE OFFERED, SOLD OR OTHERWISE TRANS- FERRED, PLEDGED OR HYPOTHECATED EXCEPT AS PERMITTED UNDER THE ACT AND APPLICA- BLE STATE SECURITIES LAWS PURSUANT TO AN EFFECTIVE REGISTRATION STATEMENT OR AN EXEMPTION THEREFROM.
+NOTICE TO RESIDENTS OF CANADA
+GAME MACHINE REPRESENTS THAT TO ITS BEST KNOWLEDGE AND UNDERSTANDING THE
+OFFER AND OFFERING OF THESE GMIT TOKENS DOES NOT CONSTITUTE AN OFFER AND OFFER- ING OF A SECURITY OR OF GAMBLING CHIPS. IN CASE OF DOUBT, BE ADVISED THAT UNLESS OTHERWISE PERMITTED UNDER SECURITIES LEGISLATION, THE HOLDER OF THIS GMIT TOKEN MUST NOT TRADE THE GMIT TOKEN BEFORE THE DATE THAT THE ISSUER BECOMES A REPORT- ING ISSUER IN ANY PROVINCE OR TERRITORY.
+NOTICE TO RESIDENTS OF CHINA
+GAME MACHINE REPRESENTS THAT TO ITS BEST KNOWLEDGE AND UNDERSTANDING THE OF- FER AND OFFERING OF THESE GMIT TOKENS DOES NOT CONSTITUTE AN OFFER AND OFFERING OF A SECURITY OR OF GAMBLING CHIPS. THE GMIT TOKENS ARE NOT BEING OFFERED OR SOLD AND MAY NOT BE OFFERED OR SOLD, DIRECTLY OR INDIRECTLY, WITHIN THE PEOPLE’S REPUB- LIC OF CHINA (FOR SUCH PURPOSES, NOT INCLUDING THE HONG KONG AND MACAU SPECIAL ADMINISTRATIVE REGIONS OR TAIWAN), EXCEPT AS PERMITTED BY THE SECURITIES AND OTH- ER LAWS AND REGULATIONS OF THE PEOPLE’S REPUBLIC OF CHINA
+NOTICE TO RESIDENTS OF THE UNITED KINGDOM
+GAME MACHINE REPRESENTS THAT TO ITS BEST KNOWLEDGE AND UNDERSTANDING THE OF- FER AND OFFERING OF THESE GMIT TOKENS DOES NOT CONSTITUTE AN OFFER AND OFFERING OF A SECURITY OR OF GAMBLING CHIPS. IN CASE OF DOUBT, BE ADVISED THAT IN THE UNITED KINGDOM THIS DOCUMENT IS BEING DISTRIBUTED ONLY TO, AND IS DIRECTED ONLY AT (AND ANY INVESTMENT ACTIVITY TO WHICH IT RELATES WILL BE ENGAGED ONLY WITH): (i) INVEST- MENT PROFESSIONALS (WITHIN THE MEANING OF ARTICLE 19(5) OF THE FINANCIAL SERVICES AND MARKETS ACT 2000 (FINANCIAL PROMOTION) ORDER 2005 AS AMENDED (THE ‘‘FPO’’)); (ii) PERSONS OR ENTITIES OF A KIND DESCRIBED IN ARTICLE 49 OF THE FPO; (iii) CERTIFIED SOPHISTICATED INVESTORS (WITHIN THE MEANING OF ARTICLE 50(1) OF THE FPO); AND (iv) OTHER PERSONS TO WHOM IT MAY OTHERWISE LAWFULLY BE COMMUNICATED (ALL SUCH PERSONS TOGETHER BEING REFERRED TO AS ‘‘RELEVANT PERSONS’’). THIS DOCUMENT HAS NOT BEEN APPROVED BY AN AUTHORISED PERSON. ANY INVESTMENT TO WHICH THIS DOCU- MENT RELATES IS AVAILABLE ONLY TO (AND ANY INVESTMENT ACTIVITY TO WHICH IT RELATES WILL BE ENGAGED ONLY WITH) RELEVANT PERSONS. THIS DOCUMENT IS DIRECTED ONLY ATRELEVANT PERSONS AND PERSONS WHO ARE NOT RELEVANT PERSONS SHOULD NOT TAKE ANY ACTION BASED UPON THIS DOCUMENT AND SHOULD NOT RELY ON IT. IT IS A CONDITION OF YOU RECEIVING AND RETAINING THIS DOCUMENT THAT YOU WARRANT TO THE COMPANY, ITS DIRECTORS, AND ITS OFFICERS THAT YOU ARE A RELEVANT PERSON.
+
+GAME MACHINE: Risks Factors and Security Measures
+
+We understand the concerns of our existing and potential investors regarding problems and risks that Game machine may face during its development. There are some of these risk factors :   Our products are highly technical and may contain undetected software bugs or hardware errors, which could manifest in a way that could seriously harm our reputation and our business. These bugs and errors can manifest in any number of ways in our products, including through diminished performance, security vulnerabilities, malfunctions, or even permanently disabled products. We have a practice of rapidly updating our products to  x these bugs. Some errors in our products may be discovered only after a product has been used by users, and may in some cases be detected only under certain circumstances or after extended use.
+
+  Our users may increasingly copy portfolio allocation directly to their broker instead of through Game Machine Platform to avoid the fees, which may negatively a ect our revenue and serious- ly harm our business.
+
+To avoid this, we decided to limit the access to our main and most successful product - AI for Stock Market. Only TOP 200 people after the Token Sale will have access to it. To protect our products for Currency and Crypto-Currency Markets we decided to set up a minimum amount of GMIT tokens for access to be granted.
+
+  If our security is compromised or if our platform is subject to attacks that prevent or thwart our users’ ability to access our products and services, our users and partners may cut back on or stop using our products and services altogether, which could seriously harm our business.
+
+Our e orts to protect the information that our users possess, may be unsuccessful due to the actions of third parties, software bugs, or other technical malfunctions, employee error or mal- feasance etc. In addition, third parties may attempt to fraudulently induce employees or users to disclose information in order to gain access to our data or our users’ data. If any of these events occurs, our or our users’ information could be accessed or disclosed improperly.
+  Unfavorable media coverage could seriously harm our business.
+
+If we receive a high degree of media coverage globally, unfavorable publicity regarding us, for example, our privacy practices, product changes, product quality, litigation, or regulatory activ- ity, or regarding the actions of our partners or our users, this could seriously harm our reputa- tion. Such negative publicity could also adversely a ect the size, demographics, engagement, and loyalty of our user base and result in decreased revenue or slower user growth rates, which could seriously harm our business.
+
+  We may be subject to regulatory investigations and proceedings in the future, which could cause us to incur substantial costs or require us to change our business practices in a way that could seriously harm our business.
+
+It is possible that a regulatory inquiry might force us to change our policies or practices. And were we to violate existing or future regulatory orders or consent decrees, we might incur sub- stantial monetary  nes and other penalties that could seriously harm our business.
+  We have a short operating history and a new business model, which makes it di cult to evalu- ate our prospects and future  nancial results and increases the risk that we will not be success-ful.
+
+We began commercial operations in 2016 and began generate pro t in 2017. We have a short operating history and a new business model, which makes it di cult to e ectively assess our future prospects. Accordingly, we believe that investors’ future perceptions and expectations, which can be idiosyncratic and vary widely, and which we do not control, will a ect our token price.
+
+Our business model is based on promotes and develops new technologies in the  eld of game productivity, blockchain and cryptocurrencies. Particularly, Game Machine is creating a global open ecosystem for the game industry on the basis of blockchain technology, with the aim to provide a uni ed technological platform for gamers, developers and advertisers to exchange their services and digital goods amongst each other with the aid of a smart-contract based dig- ital goods created by Game Machine. You should consider our business and prospects in light of the challenges we face, including the ones discussed in this section.
+ 
+We develop and will be developing our products and services in partnership with gamemakers.
+
+  The loss of one or more of our key personnel, or our failure to attract and retain other highly quali ed personnel in the future, could seriously harm our business.
+We currently depend on the continued services and performance of our key personnel, including , CEO. As we continue to grow, we cannot guarantee we will continue to attract the personnel we need to maintain our competitive position. In particular, we intend to hire a signi can't number of engineers, game maker , it developers and mathematicians, and we expect to face signi cant competition in hiring them. As we mature, the incentives to attract, retain, and motivate employ- ees provided by our Token Sale gains or by future arrangements, such as through cash bonuses, may not be as e ective as in the past. If we do not succeed in attracting, hiring, and integrating excellent personnel, or retaining and motivating existing personnel, we may be unable to grow e ectively and our business could be seriously harmed.
+
+  We have broad discretion in how we may use the net proceeds from our Token Sale, and we may not use them e ectively.
+We will use net proceeds that we receive from our Token Sale accordingly to our mission - con- stantly increasing accuracy of predictions to improve our investment products performance. Our e orts may ine ective due to poor management, regulatory investigations, and other problems. We may use a portion of the net proceeds to acquire complementary businesses, products, services, or technologies. We may also spend or invest these proceeds in a way with which our tokenholders disagree. If our management fails to use these funds e ectively, our business could be seriously harmed.
+
+  If we are unable to protect our intellectual property, the value of our brand and other intangible assets may be diminished, and our business may be seriously harmed.
+
+  If we need to license or acquire new intellectual property, we may incur substantial costs. We aim to protect our con dential proprietary information, in part, by entering into con dential-ity agreements and invention assignment agreements with all our employees, consultants, advisors, and any third parties who access or contribute to our proprietary know-how, in- formation, or technology. We also rely on trademark, copyright, patent, trade secret, and do- main-name-protection laws to protect our proprietary rights. We have  led various applications to protect aspects of our intellectual property, which could require signi cant cash expenditures. However, third parties may knowingly or unknowingly infringe our proprietary rights, third parties
