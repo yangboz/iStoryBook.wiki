@@ -182,6 +182,11 @@ Including thanks to it the size of the market of mobile games will reach in 2017
 
 12.Gamers游戏
 
+The most part of the games existing online extend on the free-to-play model and demand monetary injections for a comfortable game, and the balance is rather often tied in games on purchase of game items. In many games in-game purchase — is the way to be allocated and to cause a stir from other players. Such item can cost rather much and be remote for the average player.
+It is more than a third of loyal players, more than 12 months, and a quarter of new players which spent for a game, are dissatis ed that more successful players much stronger, more richly also own special items. In addition 24% of loyal players and 27% of new players are dissatis ed that for a comfortable game and an opportunity it is necessary to win in principle to pay.
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine003.png)
+
 13.Advertising广告
 
 12.Game development游戏开发
