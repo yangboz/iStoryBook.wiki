@@ -187,27 +187,294 @@ It is more than a third of loyal players, more than 12 months, and a quarter of 
 
 ![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine003.png)
 
+Apparently from the statistics given above quite big layer of audience is not ready to make personal investments in su cient volume for purchase of items. In spite of the fact that,
+this audience in principle is ready to pay and it accepts situation with “dishonest” balance, by means of Game Machine they could save or a ord more interesting and expensive items.
+ 
+Therefore Game Machine allocates for itself the following segments of audience:
+
+1. Gamers who in principle are not ready to pay for in-game items and try to get them by means of a game, but not always have su cient time
+
+2. Gamers who invest money in games and are ready to pay for in-game items, but because of  nancial welfare are not able to a ord even averages at the price items Gamers who already invest in games money in su cient volume and pay for in-game items average and high at the price, but had no objection to save or buy even better items .
+
 13.Advertising广告
+
+The main mistakes of advertisers and marketing specialists are the wrong de nition of target audience, the choice of streamers or the advertising platform and, as a result, an underestimating of e ciency of the advertising channel.
+Opacity of analytics and high commissions Also mistakes in assessment of e ciency of advertising channels are in uenced by lack of transparency of the analytical data given by advertising networks. In fact, all advertising networks are intermediaries in communication of the advertiser with gamers and the following metrics often are doubtful:
+
+• there are no exact data on the commission of advertising network,
+
+• there are no exact data on characteristics of a tra c,
+
+• advertising networks are subject to a fraud and do not give exact data on reality of the user
+
+**Anti-fraud**
+
+In addition the imperfect systems of an anti-fraud which are insu ciently developed by SDK and API create problems with charge of an award to the gamer participating in a campaign. According to our statistics on appendices with uses of advertising network Tapjoy about 80% of users had problems with an award for video and about 20% with big awards for heavy tasks.
 
 12.Game development游戏开发
 
+The free-to-play model which succeeded classical model of the subscription used, for example, in World of Warcraft was widely adopted very much and gave the chance to play online games to players who have no free  nance which they can spend for games. Thus, the percent of the players buying in-game items allowed to receive at competent approach to balance not smaller, and even big pro t, than in classical model of a subscription or single sale. But, nevertheless, the percent of the paying gamers is really low and by di erent estimates makes from 5 to 15% of all weight, and all other audience is hardly monetized on classical models of monetization.
+
+Game developers invest additional money in marketing, joint advertising campaigns with the well-known brands (for example, World of Tanks and Burger King, Warface and KFC, etc.) instead of increasing  nancing by development and improvements of the product. Huge layer of players at last will have an opportunity to receive things free of charge, just providing capacities of the computer for a mining, and the companies developers — at last will be able to monetize other part of the audience.
+
 **14.Basic Services基本服务**
+
+**GAME MACHINE GATEWAY**
+
+The Gateway Game Machine Gateway allows you to interact with the API of various games and services through a single entry point. Using the gateway, the player’s account is linked to the Game Machine ecosystem and its pro les in those games, the items in which he wants to receive.
+
+**GAME MACHINE CLIENT**
+
+Game Machine Client is a uniform entry point for audience of gamers in Game Machine ecosystem. The client unites in himself functionality of a purse for cryptocurrency Gamefuel and basic services for gamers, such, as:
+
+• shop of in-game items,
+
+• tasks from partners and advertisers of Ads Machine,
+
+• miner of Game Machine,advertising networks are subject to a fraud and do not give exact
+
+• purse for carrying out transactions of cryptocurrency Gamefuel
+
+**GAME MACHINE WALLET**
+
+Game Machine Wallet is the functional purse allowing participants of an ecosystem of Game Machine to make Game Machine Client which are not needing wide functionality transactions with cryptocurrency Gamefuel.
+
+Game Machine Wallet is available on Windows, Mac OS, Linux, Android, iOS.
+
+**RISE MACHINE**
+
+Rise Machine is a crowdfunding platform for fund raising for game projects. Any gamer the participant of Game Machine will be able to enclose the coins in a game and to receive a game or special bonuses the  rst. In addition the Rise-developer will be able to carry out by Initial Game O ering (IGO), suggesting to divide pro t on a game in Gamefuel tokens with crowdfund investors.
+
+**EXCHANGE MACHINE**
+
+Exchange Machine — the exchange connecting trade between popular gaming currencies and gaming assets.
+
 
 **15.Technical realization aspects技术实现方面**
 
 15.Game Machine ecosystem游戏机器生态系
 
+**GAME MACHINE ECOSYSTEM**
+
+Game Machine — blockchain, which is realized on the basis of a blockchain-framework Scorex 2 from Scorex Foundation. Scorex 2 the powerful blockchain-framework written in the Scala language, allowing to realize necessary functionality of Game Machine, such as smart contracts and the principle of LPoW. This the framework positively proved in several large
+and known blockchain-projects, one of the most famous representatives — the Waves platform.
+Game Machine will be implemented in blockchain at the program level and to limit:
+
+• the maximum mining speed of the block is approximately equivalent to two video cards of the GTX1080 family.
+
+• for con rmation that the gaming computer will use both program practices, and the basic joint ventures,
+
+• speed change of mining depending on level of credibility to knot (mining time, usage time of Game Machine and other measurable characteristics of the user).
+
+Thus, the mining will be limited only for gaming computers.Blockchain realisation of Game Machine and the algorithms used for a mining will be is in the general access in Github system, but are de ned at a design stage of a blockchain.
+
+Besides restrictions which force to use only own blockchain also the feature in realisation of all necessary functionality is added and to provide addition and new opportunities in Game Machine ecosystem. Firstly, it is implementation of smart contracts for creation of DApp on the basis of Game Machine, and also freedom in introduction of all modern and innovative solutions for development of all blockchain-sphere.
+
+Gamefuel — basic currency of a blockchain of Game Machine with an open code of the smart contract and received in an award for a mining. All functionality of Gamefuel will be realized according to CCSS standards for achievement of the maximum indicators of safety.
+
+In currency of Gamefuel there can be 18 signs after a comma, the minimum value of cryptocurrency 1 * 10^-18 Gamefuel = 1 ence.
+
 15.Game Machine游戏机器
+
+**GAME MACHINE**
+
+Server
+
+From the technical point of view of Game Machine is classical server API for interaction with it from clients under the systems Windows, Android, iOS, and, in the future, systems of the Linux and OS X family.
+The Game Machine server providing realization of API is a web application on a standard stack of technologies:
+
+• Laravel 5.4 (PHP 7.1)
+
+• Redis,
+
+• PostgreSQL,
+
+• nginx, PHP-fpm, docker containers,
+
+• UNIT tests, API tests
+
+Also for preparation of the server for highload further will be used:
+
+• memcached, RabbitMQ
+
+• microservices for PHP, Golang, nodeJS, Scala and other languages depending on tasks.
+
+The Game Machine server realizes the following functionality:
+
+• authorization and registration of users,
+
+• game services — exchange of Game Machine for in-game items
+
+• internal shop of games for Gamefuel,
+
+• the services for gamers which are closely integrated with games and system (matches with rates for Gamefuel and similar services),
+
+• social services (chats, news, discussions, etc.).
+
+Also the gamer or the user of an ecosystem of Game Machine will be able to use the website or a mobile application for use of limited number of services.
+
 
 16.Client客户端
 
+The client is appendices under operating systems written on JavaFX.
+
+The gamer will have several options of participation in development of a Gamefuel coin: it can be just a miner, or store also the copy of a blockchain of Gamefuel for decentralization maintenance. Miner which store the copy of a blockchain receive an additional award for participation in development of a platform.
+
+The Mining of a Gamefuel coin will be also available from the client and is connected by default to the main pool of Game Machine.
+
+It is focused on development and addition of new functionality for gamers and users of a coin of Gamefuel. Now in the client the full- edged purse for management of Gamefuel coins with a possibility of creation of transaction and sending Gamefuel for addresses of other users will appear.
+
 17.Ads machine广告机器
+
+Machine. It is the service for advertisers allowing to create o ers and to conduct advertising campaigns on the basis of a blockchain of Gamefuel.
+
+The technologies planned in use:
+
+• Laravel 5.4 (PHP 7.1),
+
+• Redis, memcached, RabbitMQ,
+
+• Golang and other languages for microservices,
+
+• nginx, PHP-fpm, docker-containers,
+
+• SDK for Android, iOS (java, objective c),
+
+• PostgreSQL.
+
+Within Ads Machine of the advertiser will be created:
+
+• System of creation and management of campaigns;
+
+• Separate web purses for the advertiser;
+
+• Systems of statistics and analytics;
+
+• API and SDK for de nition of achievement of actions by users;
+
+• System for the organization of support service,
+
+• Systems of additional control of a fraud and price markups.
 
 17.Rise Machine兴盛机器
 
+The technologies planned in use:
+
+• Laravel 5.4 (PHP 7.1),
+
+• Redis, memcached, RabbitMQ,
+
+• Golang and other languages for microservices,
+
+• nginx, PHP-fpm, docker-containers,
+
+• SDK for Android, iOS (java, objective c),
+
+• PostgreSQL.
+
+Within Ads Machine of the advertiser will be created:
+
+• • •
+System of creation and management of crowdfunding campaigns; Systems of statistics and analytics;
+
+System for the organization of support service,
+
 19.Exchange machine交易机器
 
+The technologies planned in use:
+
+• Laravel 5.4 (PHP 7.1),
+
+• Redis, memcached, RabbitMQ,
+
+• Golang, Scala and other languages for microservices,
+
+• nginx, PHP-fpm, docker-containers,
+
+• PostgreSQL.
+
+Within the framework of Exchange Exchange Machine will be created:
+
+• Classic exchange systems for trading,
+
+• The systems of adding ERC-20 tokens and linking them to game values,
+
+• Personal cabinet and veri cation systems
+
 18.Beta test内部测试
+
+For check of the idea and collecting statistics and necessary metrics of Game Machine in September, 2016 it is started in the beta test mode.
+
+Server
+
+The Game Machine server at a stage of beta-start is the monolithic appendix the implementing REST API for communication with the beta-client of Game Machine.
+
+The used server technologies:
+
+• Laravel 5.4 (PHP 7.1),
+
+• Redis,
+
+• PostgreSQL,
+
+• nginx, PHP-fpm, docker-containers,
+
+• unit-tests
+
+The technologies planned to use further:
+
+• memcached, RabbitMQ
+
+• microservices on PHP, Golang, nodeJS and other languages depending on tasks
+
+The server is prepared for scaling and horizontal expansion.
+
+The server undertakes tasks:
+
+• authorizations and registration of new users,
+
+• control of service functions and user characteristics,
+
+• storage and interaction with a show-window of game items,
+
+• deliveries of in-game items and micro transactions,
+
+• optimization of the client (miner) under system characteristics of the personal computer of the speci c user,
+
+• control and distribution of the coins received by means of a mining
+
+• maintaining classical and event-based statistics.
+
+At the moment the mining of internal currency in the client is a mining of the third-par-
+ty currencies having low requirements to characteristics of the computer. The base cur- rency, which is in the beta-client Gamefuel — Zcash.
+
+Distribution of an award to users for a mining happens by calculation of value of change of an indicator found a sphere (rating) on a bullet on each user of times at 1 o’clock, normalization of these data and distribution of change of balance of the address on a bullet for an hour according to the obtained normalized data. Control and veri cation of data are carried out by the server interacting only with API of a pool.
+This scheme has the shortcomings and is not scalable and suitable for realization of all opportunities and achievement of all purposes which are put before itself by Game Ma-chine.
+
+**Client**
+
+The client of Game Machine at a stage of beta-start represents realization of the main functionality and the miner of currency allows to start, to perform third-party advertising tasks and to interact with the server on REST API.
+Important feature of the beta-client of Game Machine — control of loading of resources of the computer for delay and a stop of a miner in operating time with the computer and automatic resumption of work of a miner at the idle time moments within several seconds. This feature allows not only to level in uence of logs from a miner on the used computer, but also in a full measure to use computer resources.
+
+In beta-implementation on the client di erent miner for di erent currencies, depending on used on the computer the equipment are used. Miners are directly connected to a pool and they are workers, and distribution of an award happens on the party of the Game Machine server. As well as it was told earlier, at the moment basic currency for a mining is Zcash.
+Miner are sub programmes of the client and are downloaded and established from the server in the background in operating time of the Game Machine program. The user should not adjust something and to check, the program itself will de ne a suitable miner, will download it and will start.
+
+The used technologies:
+
+• JavaFX, CSS, FXML — a graphic cover
+
+• Spring Boot — internal logic of the program
+
+• Retro t, Jackson — work with REST API
+
+• WinAPI, DxApi — communication with an operating system and drivers of the video card.
+
+The program has a possibility of work in the background, a conclusion of notices and auto start.
+
+Screenshots of the Game Machine program for Windows OS are given below.
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine003.png)
+
 
 **24.Development plan of project项目开发计划**
 
