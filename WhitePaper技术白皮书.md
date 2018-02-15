@@ -664,7 +664,7 @@ Exchange for Gamefuel coins will be carried out after start of the main Game Mac
 
 **Use of the funds raised on ICO**
 
-![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine09.png)
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine009.png)
 
 **Safety and responsibility for the raised funds**
 
