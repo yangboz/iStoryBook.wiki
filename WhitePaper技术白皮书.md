@@ -484,11 +484,208 @@ Screenshots of the Game Machine program for Windows OS are given below.
 
 **24.Development plan of project项目开发计划**
 
+It is shown bellow short roadmap development of the project for 2 years ahead from the moment of the beginning of the  rst work on the Game Machine project below. We see Game Machine a new global milestone in development of a game-industry and we consider that it is that minimum which we will manage to make for this period. Some stages are not considered in this roadmap — a thicket it the repeating events or are more rare hidden from us behind “war fog”.
+
+March, 2017:
+
+• Creation of a concept of the project.
+
+• Investment of own means ($80 000);
+
+• Start of development of the project.
+
+May, 2017:
+
+• MVP Game Machine blockchain protocol and gateway to withdraw in-game items;
+
+• Receiving Pre-seed of investments ($120 000);
+
+• Start of development of Game Machine Client
+
+September, 2017:
+
+• The closed beta test Game Machine (mining, conclusion of the items WoT, CS:GO, Dota 2).
+
+October, 2017:
+
+• Testing the advertising model using third-party advertising based on the beta client;
+
+• Creation of the Game Machine mobile application,
+
+• Addition of items and conclusion in the games Warface, WarThunder, World of Warships;
+
+• Creation of a private o ce of the investor.
+
+November, 2017:
+
+• Addition of a possibility of purchase for coins of the games Steam and transfer to the Steam-account.
+
+• Pre-ICO
+
+December, 2017:
+
+• •
+Carrying out ICO. The purpose — $20m;
+
+Main improvements Game Machine PC Client and App
+
+January, 2018:
+
+• Start development own advertising network - Ads Machine
+
+• Development of referral system
+
+• Development of the system of pumping and rewardings for gamers
+
+February, 2018:
+
+• Development of the website for control of a miner and introduction of additional functions
+
+March, 2018:
+
+• Transfer of a miner to Gamefuel blockchain;
+
+• Exchange of tokens of GMIT for Gamefuel;
+
+• Development of iOS of the application for management of a miner and additional awards for gamers.
+
+April, 2018:
+
+• Gamefuel conclusion to the exchanges;
+
+• Gamefuel Wallet creation.
+
+June, 2018:
+
+• Start of MVP Ads Machine.
+
+August, 2018:
+
+• Ads Machine start.
+
+September, 2018:
+
+• Development of external API Game Machine.
+
+• MVP Rise Machine.
+
+December, 2018:
+
+• Development of internal game shop for indie-developers.
+
+• Rise Machine start.
+
+March, 2019:
+
+• Development anti-fraud on the basis of blockchain technology decisions for advertising displays on partner resources.
+
+July, 2019:
+
+• Expansion of advertising network Ads Machine for displays on partner resources.
+
+September, 2019:
+
+• MVP Exchange Machine.
+
+November, 2019:
+
+• Exchange Machine start.
+
 **27.ICO**
 
 28.ICO purpose
 
+**ICO PURPOSES**
+
+Our idea — creation of the global open ecosystem for a game-industry constructed on the basis of blockchain technology. Game Machine will unite all participants of this market: gamers, developers, advertisers for the sake of development of the industry and improvement of quality of game products.
+
+Currency Gamefuel— it is a liquid asset in which are interested large gaming community as Gamefuelhas direct converting in in-game items and it is used for a global turn in a game-industry between gamers, developers and advertisers. Also after entry into the exchanges currency Gamefuelit can be used for speculative trade.
+
+For implementation of all ideas and realization of a product the capital on development, the capital on marketing is necessary for us for an exit to worldwide the market and working capital for implementation of obligations to miner (currency exchange on in-game items).
+
+We expect that our project will be attractive to members crypto - communities which will promote development of the project by investments and will take part in creation of new infrastructure for gamers, the cryptoworld and the world of digital-advertising.
+
 29.Characteristics of ICO
+
+**CHARACTERISTICS OF ICO**
+
+On end of the period of sale of tokens all participants will receive ERC-20 exchange GMIT in network Ethereum.
+After start of the main network the exchange token of GMIT will be exchanged for Gamefuel coins in the ratio de ned at the time of exchange or kept for a possibility of receiving pro t on advertising network Ads Machine. All operations described in the present document will be performed by means of Gamefuel coins, and the exchange token of GMIT will allow to
+receive coins from initial issue.
+
+Pre-sale
+
+Start date of Pre-sale: November 21, 2017. Expiration date of Pre-sale: December 5, 2017
+
+Discount for tokens for the period of Pre-sale:
+
+• 40% (1 GMIT = 0.00024 ETH) during  rst day,
+
+• 30% (1 GMIT = 0.00028 ETH) during second day, • 25% (1 GMIT = 0.0003 ETH) during third day,
+
+• 20% (1 GMIT = 0.00032 ETH) remaining days,
+
+The maximum hardcap Pre-sale in ETH — 2 800 ETH.
+
+
+**Main sale**
+
+Start date of ICO: December 14, 2017. Expiration date of ICO: January 31, 2018
+The total amount of the released coins: 140 000 000 GMIT Basic exchange rate of GMIT on ICO: 1 GMIT = 0.0004 ETH
+The minimum quantity for purchase: 25 GMIT (0.01 ETH)
+The maximum quantity for purchase: 7, 500 000 GMIT (3 000 ETH)
+
+**Bonuses:**
+
+1 week: +15% of volume of the bought GMIT tokens, 2 week: +10% of volume of the bought GMIT tokens, 3 week: +5% of volume of the bought GMIT tokens.
+Referral program: 6 000 000 GMIT (4,6% of total amount) Bounty: 2 000 000 GMIT (1,5% of total amount)
+Hardcap: 40 000 ETH Softcap: 3 000 ETH
+
+Rules of issue and distribution of coins
+
+• For investors of ICO will it is available to 71,4% of total amount (100 000 000 GMIT) including all bonuses.
+
+• For initial distribution of in-game of items and balance for payments to gamers 14,3% of total amount (20 000 000 GMIT) will be used.
+
+• 7,1% (10 000 000 GMIT) of tokens will be distributed between participants of team.
+
+• For a bounty 1,4% of total amount (2 000 000 GMIT) will be used.
+
+• For an award to advisors 1,4% of total amount (2 000 000 GMIT) will be used.
+
+• For the referral program 4,3% of total amount (6 000 000 GMIT) will be used,
+
+• All raised funds are accepted and stored on purses with the multi signature.
+
+Time of distribution of Gamefuel and performance of the contract
+
+Data on quantity of coins at a stage of work of Gamefuel in the beta test will be available all participant of ICO in a private o ce, and exchange tokens of GMIT will be transferred to Ethereum of the address of participants during ICO.
+Exchange for Gamefuel coins will be carried out after start of the main Game Machine version on own blockchain to the period from March to May, 2018.
+
+**Use of the funds raised on ICO**
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine09.png)
+
+**Safety and responsibility for the raised funds**
+
+All raised funds are raised for Ethereum a purse with the multi signature of three escrow-participating. This information will be open and available to any user of the website gamemachine.io.
+The main amount of collecting is transferred on this Ethereum-purse during ICO by means of the contract.
+
+**Achievement of the objectives of collecting and the realized products**
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine010.png)
+
+**Description of the contract of an exchange token**
+
+PAY ATTENTION: CRYPTOGRAPHIC COINS ABOUT WHICH IT IS TOLD IN THIS ARTICLE ARE COINS ON BLOCKCHAIN GAMEFUEL WHICH ARE SUPPORTED BY THE SOFTWARE OF GAME MACHINE. THEY ARE NOT ERC-20 COMPATIBLE TOKENS WHICH ARE AVAILABLE ON BLOCKCHAIN ETHEREUM.
+In the end of the period of sale of tokens all participants will receive ERC-20 an exchange token of GMIT in network Etherium.
+
+After start of the main network Game Machine the exchange token will be exchanged for Gamefuel coins in the ratio 1:1. All operations described in the present document will be performed by means of Gamefuel coins, and the exchange token of GMIT will allow to receive coins from initial issue.
+
+The code of the contract of an exchange token Game Machine (further — GMIT) is located in the Github system on the account gmo cial (it is available on to the reference) and the main code of the contract is given below.
+The token is based on the contract MintableToken from Open Zeppelin.
+
+![game machine](https://raw.githubusercontent.com/yangboz/iStoryBook/master/documents/GameMachine011.png)
 
 **31.Game Machine Development**
 
