@@ -1,6 +1,6 @@
 1. Executive Summary
 
-iStoryBooks is a company dealing in crypto story book services situated in all county in the world(Currently in China). An crypto story book service, we provide story books with the same love and care that kids and parents play togeather offline. In those situations where the owner is unable to take their story book along with them, iStoryBooks offers them the option to breed online(in block chain) surroundings they are familiar with. We have trained professionals who are used to dealing with drawing and painting and are available for updated story book templates over a period of few days. 
+iStoryBooks is a company dealing in story book services situated in all county in the world(Currently in China). An crypto story book service, we provide story books with the same love and care that kids and parents play togeather offline. In those situations where the owner is unable to take their story book along with them, iStoryBooks offers them the option to breed online(in block chain) surroundings they are familiar with. We have trained professionals who are used to dealing with drawing and painting and are available for updated story book templates over a period of few days. 
 
 This business plan intends to highlight the progress of the iStoryBooks from the day of the launch and the projections that we have estimated in the next five years for the company. The story book business has achieved new heights in the past weeks, and with increasing number of blockchain followers, this business can only experience exponential growth.
 
