@@ -5,3 +5,5 @@ One of the most fascinating topics in computer science world is Artificial Intel
 Genetic algorithms with Java： http://fxapps.blogspot.co.at/2017/01/genetic-algorithms-with-java.html
 
 Genetic algorithms: cool name & damn simple: https://github.com/harvitronix/neural-network-genetic-algorithm
+
+遗传算法与重现画像: https://github.com/kennycason/genetic_draw/blob/master/README-ZH.md
