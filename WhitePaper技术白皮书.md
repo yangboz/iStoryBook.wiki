@@ -1,3 +1,7 @@
+1.**Abstraction**
+
+> Game Machine is the global open ecosystem for a game industry constructed on the basic of the blockchain technology. Game Machine will unite all participant of this market: gamers, developers, advertisers for the sake of development of the industry and improvement of game products quality.
+
 2.**Game Machine游戏机器**
 
 Game Machine is the global open ecosystem for a game industry constructed on the basic of the blockchain technology. Game Machine will unite all participant of this market: gamers, developers, advertisers for the sake of development of the industry and improvement of game products quality.
