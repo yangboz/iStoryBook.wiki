@@ -64,3 +64,24 @@ MVP —— Mininum Viable Product，针对天使用户的最小功能组合，�
 
 3.分享:合成一张卡片图片(+文字)分享到朋友圈；
 
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/1.jpg" width="20%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/2.jpg" width="20%">
+
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/3.png" width="50%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/4.png" width="50%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/5.png" width="50%">
+
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/6.jpg" width="20%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/7.jpg" width="20%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/8.jpg" width="20%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/9.jpg" width="20%">
+
+<img src="https://raw.githubusercontent.com/yangboz/iStoryBook/master/MVP/0.0.1/10.jpg" width="20%">
