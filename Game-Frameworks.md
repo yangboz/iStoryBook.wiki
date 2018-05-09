@@ -1,5 +1,7 @@
 ## Cocos2d
 
+http://www.cocos2d-x.org/docs/creator/manual/en/
+
 ## Egret
 
 ## Unity
