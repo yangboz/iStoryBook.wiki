@@ -4,6 +4,6 @@ Blockchain technology provides the basis for a dynamic shared ledger that can be
 
 ## SmartContract
 
-## Ethurum Solidity
+### Ethurum Solidity
 
-## Nebulas DApps
+### Nebulas DApps
