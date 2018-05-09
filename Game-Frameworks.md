@@ -4,6 +4,8 @@
 
 ## Unity
 
-### references
+### Dynamic Assets
 
-game-asset-loader:http://smus.com/game-asset-loader/
+http://www.cocos2d-x.org/docs/creator/manual/en/scripting/load-assets.html
+
+http://smus.com/game-asset-loader/
