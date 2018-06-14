@@ -1,3 +1,5 @@
+http://wikis.sub.uni-hamburg.de/lhn/index.php/Story_Generator_Algorithms
+
 ## OptaPlanner
 
 A StoryBook planning problem has an optimal goal, based on limited resources and under specific constraints. Optimal goals can be any number of things, such as:
@@ -21,7 +23,6 @@ Physical assets, for example, book, computers, delivering, etc.
 
 ### References
 https://docs.optaplanner.org/7.7.0.Final/optaplanner-docs/html_single/index.html
-http://wikis.sub.uni-hamburg.de/lhn/index.php/Story_Generator_Algorithms
 
 
 
@@ -31,10 +32,11 @@ One of the most fascinating topics in computer science world is Artificial Intel
 
 ### Reference
 
-http://wikis.sub.uni-hamburg.de/lhn/index.php/Story_Generator_Algorithms
-
 Genetic algorithms with Java： http://fxapps.blogspot.co.at/2017/01/genetic-algorithms-with-java.html
 
 Genetic algorithms: cool name & damn simple: https://github.com/harvitronix/neural-network-genetic-algorithm
 
 https://github.com/kennycason/genetic_draw/blob/master/README-ZH.md
+
+## DeepLearning
+
