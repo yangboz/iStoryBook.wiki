@@ -89,4 +89,6 @@ Waller Hastings of Northern State University, Aberdeen, SD, has suggested a simp
 (Hastings)
 
 ### References
+
+https://www.techlearning.com/tl-advisor-blog/5446
 http://www.seussville.com/games_hb/storymaker/story_maker.html
