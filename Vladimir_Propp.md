@@ -70,3 +70,23 @@ PUNISHMENT: The villain suffers the consequences of their actions, perhaps at th
 
 WEDDING: The hero marries and is rewarded or promoted by the family or community, typically ascending to a throne.
 Some of these functions may be inverted, such as the hero receives an artifact of power whilst still at home, thus fulfilling the donor function early. Typically such functions are negated twice, so that it must be repeated three times in Western cultures.[5]
+
+**_ Hastings's Simplified Version of Propp's Functions **
+
+Waller Hastings of Northern State University, Aberdeen, SD, has suggested a simplified version of Propp's functions:
+
+* There is a lack of something.
+
+* This forces the hero to go on a quest to eliminate the lack.
+
+* On the quest, the hero encounters a magical helper.
+(S)he is subjected to one or more tests. This may be divided into two:
+
+* an initial, qualifying test necessary to secure the helpers' help
+* additional tests related to the quest itself.
+
+* After passing the test, (s)he achieves his/her reward.
+(Hastings)
+
+### References
+http://www.seussville.com/games_hb/storymaker/story_maker.html
