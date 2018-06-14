@@ -93,5 +93,3 @@ Waller Hastings of Northern State University, Aberdeen, SD, has suggested a simp
 https://www.techlearning.com/tl-advisor-blog/5446
 
 http://www.seussville.com/games_hb/storymaker/story_maker.html
-
-http://wikis.sub.uni-hamburg.de/lhn/index.php/Story_Generator_Algorithms
